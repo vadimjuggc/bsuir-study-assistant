@@ -1,0 +1,168 @@
+{
+  "student": {
+    "name": "Студент БГУИР",
+    "group": "513801",
+    "faculty": "ФКП",
+    "speciality": "КИ (ПМС)",
+    "course": 2,
+    "semester": 3,
+    "record_book": "********",
+    "subgroup": 1
+  },
+  "snapshot_date": "2026-12-06",
+  "semester_end_target": "2026-12-26",
+  "gpa": {
+    "overall": 8.33,
+    "semester_current": 8.36,
+    "semester_final": 0.0
+  },
+  "omissions": {
+    "unexcused_hours_total": 14,
+    "ignored_subjects": [
+      "Кураторский, информационный час",
+      "ФизК"
+    ],
+    "thresholds": {
+      "monthly_scholarship_limit_h": 10
+    },
+    "unexcused_entries": [
+      {"date": "2026-12-01", "subject": "СПЭ", "hours": 2},
+      {"date": "2026-10-27", "subject": "Кураторский, информационный час", "hours": 2},
+      {"date": "2026-10-26", "subject": "ФизК", "hours": 2},
+      {"date": "2026-10-08", "subject": "БД", "hours": 2},
+      {"date": "2026-10-08", "subject": "БД", "hours": 2},
+      {"date": "2026-09-24", "subject": "БД", "hours": 2},
+      {"date": "2026-09-08", "subject": "СПЭ", "hours": 2}
+    ],
+    "by_subject": {
+      "БД": 6,
+      "СПЭ": 4,
+      "Кураторский, информационный час": 2,
+      "ФизК": 2
+    },
+    "excused_documents": []
+  },
+  "checkpoints": [
+    {"id": 1, "date": "2026-10-01", "avg": 8.50, "omissions_h": 4, "done": 5, "total": 9},
+    {"id": 2, "date": "2026-11-01", "avg": 8.25, "omissions_h": 6, "done": 5, "total": 9},
+    {"id": 3, "date": "2026-12-01", "avg": 8.25, "omissions_h": 0, "done": 4, "total": 8}
+  ],
+  "subjects": [
+    {
+      "code": "ЭП",
+      "name": "Электронные приборы",
+      "control_type": "Зачет",
+      "hours": 108,
+      "credits": 3,
+      "exam_date": null,
+      "lecturer": null,
+      "marks": {"ЛК": [], "ПЗ": [], "ЛР": []},
+      "labs": {"done": 0, "total": 4, "overdue": 0}
+    },
+    {
+      "code": "ПнаЯВУ",
+      "name": "Программирование на языках высокого уровня",
+      "control_type": "Зачет + Курс. проект",
+      "hours": 256,
+      "credits": 7,
+      "exam_date": null,
+      "lecturer": null,
+      "marks": {"ЛК": [], "ЛР": [8, 8, 8, 8]},
+      "labs": {"done": 4, "total": 8, "overdue": 0},
+      "course_project": {
+        "progress_pct": 65,
+        "submitted_pct": 85,
+        "status_note": "3-я процентовка (85%) отправлена, ждёт проверки",
+        "milestones": ["01.10 — 25%", "01.11 — 65%", "отправлено — 85%"]
+      }
+    },
+    {
+      "code": "БЖЧ",
+      "name": "Безопасность жизнедеятельности человека",
+      "control_type": "Экзамен",
+      "hours": 120,
+      "credits": 3,
+      "exam_date": "2027-01-05",
+      "lecturer": "Камлач В. И.",
+      "marks": {"ЛК": [], "ПЗ": [9, 9, 9, 9, 10, 9], "ЛР": [9, 10, 9, 9, 9]},
+      "labs": {"done": 5, "total": 8, "overdue": 0}
+    },
+    {
+      "code": "БД",
+      "name": "Базы данных",
+      "control_type": "Зачет",
+      "hours": 108,
+      "credits": 3,
+      "exam_date": null,
+      "lecturer": null,
+      "marks": {"ЛК": [], "ЛР": [8, 9, 6, 7, 9, 6]},
+      "labs": {"done": 6, "total": 6, "overdue": 0}
+    },
+    {
+      "code": "СММиФ",
+      "name": "Специальные математические методы и функции",
+      "control_type": "Экзамен",
+      "hours": 108,
+      "credits": 3,
+      "exam_date": "2027-01-09",
+      "lecturer": "Романчук Т. А.",
+      "marks": {"ЛК": [], "ПЗ": [7]},
+      "labs": {"done": 0, "total": 0, "overdue": 0}
+    },
+    {
+      "code": "СПЭ",
+      "name": "Современная политэкономия",
+      "control_type": "Экзамен",
+      "hours": 108,
+      "credits": 3,
+      "exam_date": "2027-01-14",
+      "lecturer": "Макеева Е. Н.",
+      "marks": {"ЛК": [], "ПЗ": []},
+      "labs": {"done": 0, "total": 0, "overdue": 0}
+    },
+    {
+      "code": "ТВиМС",
+      "name": "Теория вероятностей и математическая статистика",
+      "control_type": "Экзамен",
+      "hours": 108,
+      "credits": 3,
+      "exam_date": "2027-01-18",
+      "lecturer": "Матвеенко В. В.",
+      "marks": {"ЛК": [], "ПЗ": []},
+      "labs": {"done": 0, "total": 0, "overdue": 0}
+    },
+    {
+      "code": "Философия",
+      "name": "Философия",
+      "control_type": "Экзамен",
+      "hours": 108,
+      "credits": 3,
+      "exam_date": "2027-01-23",
+      "lecturer": "Шепетюк В. В.",
+      "marks": {"ЛК": [], "ПЗ": []},
+      "labs": {"done": 0, "total": 0, "overdue": 0}
+    },
+    {
+      "code": "ВОВСНВМВ",
+      "name": "Великая Отечественная война советского народа (в контексте Второй мировой войны)",
+      "control_type": "Дифф. зачет",
+      "hours": 72,
+      "credits": 2,
+      "exam_date": null,
+      "lecturer": null,
+      "marks": {"ЛК": [], "ПЗ": [8, 8, 8]},
+      "labs": {"done": 0, "total": 0, "overdue": 0}
+    },
+    {
+      "code": "ФизК",
+      "name": "Физическая культура",
+      "control_type": "Зачет",
+      "hours": 68,
+      "credits": 0,
+      "exam_date": null,
+      "lecturer": null,
+      "marks": {"ПЗ": []},
+      "labs": {"done": 0, "total": 0, "overdue": 0}
+    }
+  ]
+}

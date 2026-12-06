@@ -1,0 +1,390 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BSUIR Study Assistant//RU
+X-WR-CALNAME:БГУИР 513801
+X-WR-TIMEZONE:Europe/Minsk
+BEGIN:VEVENT
+UID:63554235d6a382c1@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261207T120000
+DTEND;TZID=Europe/Minsk:20261207T132500
+SUMMARY:ПнаЯВУ [ЛК]
+LOCATION:310-4 к.
+DESCRIPTION:Программирование на языках высокого уровня | Преп.: Русин В.Г.
+END:VEVENT
+BEGIN:VEVENT
+UID:56117404cf803edd@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261207T133500
+DTEND;TZID=Europe/Minsk:20261207T150000
+SUMMARY:ФизК [ПЗ]
+LOCATION:
+DESCRIPTION:Физическая культура | Преп.: —
+END:VEVENT
+BEGIN:VEVENT
+UID:2eda50074e68a80d@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261207T153000
+DTEND;TZID=Europe/Minsk:20261207T165500
+SUMMARY:СПЭ [ПЗ]
+LOCATION:312-4 к.
+DESCRIPTION:Современная политэкономия | Преп.: Гахария Т.Н.
+END:VEVENT
+BEGIN:VEVENT
+UID:1c6371b9f1eee1be@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261207T170500
+DTEND;TZID=Europe/Minsk:20261207T183000
+SUMMARY:ТВиМС [ПЗ]
+LOCATION:316-4 к.
+DESCRIPTION:Теория вероятностей и математическая статистика | Преп.: Матвеенко В.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:52e3df86d4bc8b75@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261208T083000
+DTEND;TZID=Europe/Minsk:20261208T095500
+SUMMARY:ВОВСНВМВ [ЛК]
+LOCATION:409-1 к.
+DESCRIPTION:Великая Отечественная война советского народа (в контексте Второй мировой войны) | Преп.: Куракевич Н.И.
+END:VEVENT
+BEGIN:VEVENT
+UID:07321fbb3c07ea5e@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261208T100500
+DTEND;TZID=Europe/Minsk:20261208T113000
+SUMMARY:Философия [ЛК]
+LOCATION:409-1 к.
+DESCRIPTION:Философия | Преп.: Шепетюк В.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:95c6a88a17aba3cd@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261208T120000
+DTEND;TZID=Europe/Minsk:20261208T132500
+SUMMARY:СММиФ [ПЗ]
+LOCATION:311-4 к.
+DESCRIPTION:Специальные математические методы и функции | Преп.: Романчук Т.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:e250babe5ab96081@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261208T133500
+DTEND;TZID=Europe/Minsk:20261208T150000
+SUMMARY:ВОВСНВМВ [ПЗ]
+LOCATION:410-4 к.
+DESCRIPTION:Великая Отечественная война советского народа (в контексте Второй мировой войны) | Преп.: Янковский Ю.Ю. | Перенос с 29.09 на 05.10 15:30\, 401-2
+END:VEVENT
+BEGIN:VEVENT
+UID:3ce136409f6769da@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261208T153000
+DTEND;TZID=Europe/Minsk:20261208T165500
+SUMMARY:К.Ч. [ПЗ]
+LOCATION:414-4 к.
+DESCRIPTION:Кураторский\, информационный час | Преп.: Ефремова А.Ю.
+END:VEVENT
+BEGIN:VEVENT
+UID:34fae3af07abce39@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261209T083000
+DTEND;TZID=Europe/Minsk:20261209T095500
+SUMMARY:ПнаЯВУ [ЛК]
+LOCATION:211-3 к.
+DESCRIPTION:Программирование на языках высокого уровня | Преп.: Русин В.Г.
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fe817a6c5c4407@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261209T100500
+DTEND;TZID=Europe/Minsk:20261209T113000
+SUMMARY:БЖЧ [ЛК]
+LOCATION:211-3 к.
+DESCRIPTION:Безопасность жизнедеятельности человека | Преп.: Камлач В.И.
+END:VEVENT
+BEGIN:VEVENT
+UID:60476840507fa9fc@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261209T120000
+DTEND;TZID=Europe/Minsk:20261209T132500
+SUMMARY:ПнаЯВУ [ЛР]
+LOCATION:512-5 к.
+DESCRIPTION:Программирование на языках высокого уровня | Преп.: Марзалюк А.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:1d1e93101d093830@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261210T120000
+DTEND;TZID=Europe/Minsk:20261210T132500
+SUMMARY:ФизК [ПЗ]
+LOCATION:
+DESCRIPTION:Физическая культура | Преп.: —
+END:VEVENT
+BEGIN:VEVENT
+UID:3a10401f22176fff@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261210T133500
+DTEND;TZID=Europe/Minsk:20261210T150000
+SUMMARY:БД [ЛК]
+LOCATION:206-3 к.
+DESCRIPTION:Базы данных | Преп.: Андриалович И.В. | занятия по 03.12
+END:VEVENT
+BEGIN:VEVENT
+UID:fd1582e3c9346992@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261210T153000
+DTEND;TZID=Europe/Minsk:20261210T165500
+SUMMARY:Философия [ПЗ]
+LOCATION:301-4 к.
+DESCRIPTION:Философия | Преп.: Шепетюк В.В. | с 14.09
+END:VEVENT
+BEGIN:VEVENT
+UID:1d84b4f0b430be07@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261211T100500
+DTEND;TZID=Europe/Minsk:20261211T113000
+SUMMARY:БЖЧ [ЛР]
+LOCATION:603-2 к.
+DESCRIPTION:Безопасность жизнедеятельности человека | Преп.: Капустина Н.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef08862ffdd2b5e9@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261211T120000
+DTEND;TZID=Europe/Minsk:20261211T132500
+SUMMARY:ТВиМС [ЛК]
+LOCATION:209-3 к.
+DESCRIPTION:Теория вероятностей и математическая статистика | Преп.: Матвеенко В.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4cb218d54dd38b@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261211T133500
+DTEND;TZID=Europe/Minsk:20261211T150000
+SUMMARY:СММиФ [ЛК]
+LOCATION:209-3 к.
+DESCRIPTION:Специальные математические методы и функции | Преп.: Романчук Т.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:106f95906cb00ebb@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261214T120000
+DTEND;TZID=Europe/Minsk:20261214T132500
+SUMMARY:ЭП [ЛК]
+LOCATION:215-3 к.
+DESCRIPTION:Электронные приборы | Преп.: Глецевич П.О.
+END:VEVENT
+BEGIN:VEVENT
+UID:919e89907edabc2e@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261214T133500
+DTEND;TZID=Europe/Minsk:20261214T150000
+SUMMARY:ФизК [ПЗ]
+LOCATION:
+DESCRIPTION:Физическая культура | Преп.: —
+END:VEVENT
+BEGIN:VEVENT
+UID:fd941ff3ba4f825f@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261214T153000
+DTEND;TZID=Europe/Minsk:20261214T165500
+SUMMARY:СПЭ [ПЗ]
+LOCATION:312-4 к.
+DESCRIPTION:Современная политэкономия | Преп.: Гахария Т.Н.
+END:VEVENT
+BEGIN:VEVENT
+UID:5e65408a8c0935d1@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261214T170500
+DTEND;TZID=Europe/Minsk:20261214T183000
+SUMMARY:ТВиМС [ПЗ]
+LOCATION:316-4 к.
+DESCRIPTION:Теория вероятностей и математическая статистика | Преп.: Матвеенко В.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:49ff04e825dd3ea5@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261215T083000
+DTEND;TZID=Europe/Minsk:20261215T095500
+SUMMARY:СПЭ [ЛК]
+LOCATION:409-1 к.
+DESCRIPTION:Современная политэкономия | Преп.: Макеева Е.Н.
+END:VEVENT
+BEGIN:VEVENT
+UID:44d11122061695b3@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261215T100500
+DTEND;TZID=Europe/Minsk:20261215T113000
+SUMMARY:Философия [ЛК]
+LOCATION:409-1 к.
+DESCRIPTION:Философия | Преп.: Шепетюк В.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:fec23d2757cfba5e@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261215T120000
+DTEND;TZID=Europe/Minsk:20261215T132500
+SUMMARY:СММиФ [ПЗ]
+LOCATION:311-4 к.
+DESCRIPTION:Специальные математические методы и функции | Преп.: Романчук Т.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:5990be4d76ed7771@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261215T133500
+DTEND;TZID=Europe/Minsk:20261215T150000
+SUMMARY:ПнаЯВУ [ЛР]
+LOCATION:502-5 к.
+DESCRIPTION:Программирование на языках высокого уровня | Преп.: Марзалюк А.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:310c0a229dee7f6b@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261216T083000
+DTEND;TZID=Europe/Minsk:20261216T095500
+SUMMARY:ПнаЯВУ [ЛК]
+LOCATION:211-3 к.
+DESCRIPTION:Программирование на языках высокого уровня | Преп.: Русин В.Г.
+END:VEVENT
+BEGIN:VEVENT
+UID:48cc2f7325420cec@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261216T100500
+DTEND;TZID=Europe/Minsk:20261216T113000
+SUMMARY:БЖЧ [ЛК]
+LOCATION:211-3 к.
+DESCRIPTION:Безопасность жизнедеятельности человека | Преп.: Камлач В.И.
+END:VEVENT
+BEGIN:VEVENT
+UID:3688916b142cff7a@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261216T120000
+DTEND;TZID=Europe/Minsk:20261216T132500
+SUMMARY:Философия [ПЗ]
+LOCATION:419-4 к.
+DESCRIPTION:Философия | Преп.: Шепетюк В.В. | с 14.09
+END:VEVENT
+BEGIN:VEVENT
+UID:8a67ca7f3870ff4f@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261217T083000
+DTEND;TZID=Europe/Minsk:20261217T095500
+SUMMARY:БД [ЛР]
+LOCATION:604-2 к.
+DESCRIPTION:Базы данных | Преп.: Воробей А.В. | занятия по 17.12
+END:VEVENT
+BEGIN:VEVENT
+UID:074cb83b4faedb66@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261217T100500
+DTEND;TZID=Europe/Minsk:20261217T113000
+SUMMARY:ЭП [ЛР]
+LOCATION:317-1 к.
+DESCRIPTION:Электронные приборы | Преп.: Короткевич Д.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8cb5e7c0075bbf@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261217T120000
+DTEND;TZID=Europe/Minsk:20261217T132500
+SUMMARY:ФизК [ПЗ]
+LOCATION:
+DESCRIPTION:Физическая культура | Преп.: —
+END:VEVENT
+BEGIN:VEVENT
+UID:9b92bfd361b80391@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261217T133500
+DTEND;TZID=Europe/Minsk:20261217T150000
+SUMMARY:БД [ЛК]
+LOCATION:206-3 к.
+DESCRIPTION:Базы данных | Преп.: Андриалович И.В. | занятия по 03.12
+END:VEVENT
+BEGIN:VEVENT
+UID:73905d9e6c948a8e@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261218T083000
+DTEND;TZID=Europe/Minsk:20261218T095500
+SUMMARY:ЭП [ПЗ]
+LOCATION:311а-1 к.
+DESCRIPTION:Электронные приборы | Преп.: Адамович В.Е.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea7f3404a72e3a68@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261218T100500
+DTEND;TZID=Europe/Minsk:20261218T113000
+SUMMARY:БЖЧ [ПЗ]
+LOCATION:603-2 к.
+DESCRIPTION:Безопасность жизнедеятельности человека | Преп.: Капустина Н.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:8ddbc5599ba3e222@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261218T120000
+DTEND;TZID=Europe/Minsk:20261218T132500
+SUMMARY:ТВиМС [ЛК]
+LOCATION:209-3 к.
+DESCRIPTION:Теория вероятностей и математическая статистика | Преп.: Матвеенко В.В.
+END:VEVENT
+BEGIN:VEVENT
+UID:9cff628b40799edc@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261218T133500
+DTEND;TZID=Europe/Minsk:20261218T150000
+SUMMARY:СММиФ [ЛК]
+LOCATION:209-3 к.
+DESCRIPTION:Специальные математические методы и функции | Преп.: Романчук Т.А.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed2fca1f0f8b1220@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20261218T153000
+DTEND;TZID=Europe/Minsk:20261218T165500
+SUMMARY:Инф. час [ПЗ]
+LOCATION:509-2 к.
+DESCRIPTION:Информационный час | Преп.: Ефремова А.Ю.
+END:VEVENT
+BEGIN:VEVENT
+UID:8f7bdbd4a26da2dc@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270104T140000
+DTEND;TZID=Europe/Minsk:20270104T150000
+SUMMARY:[Консультация] БЖЧ
+LOCATION:601-2 к.
+DESCRIPTION:Безопасность жизнедеятельности человека
+END:VEVENT
+BEGIN:VEVENT
+UID:6478332863099ee5@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270105T083000
+DTEND;TZID=Europe/Minsk:20270105T140000
+SUMMARY:[Экзамен] БЖЧ
+LOCATION:601-2 к.
+DESCRIPTION:Безопасность жизнедеятельности человека
+END:VEVENT
+BEGIN:VEVENT
+UID:ffb73666367df6e6@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270108T140000
+DTEND;TZID=Europe/Minsk:20270108T150000
+SUMMARY:[Консультация] СММиФ
+LOCATION:320-4 к.
+DESCRIPTION:Специальные математические методы и функции
+END:VEVENT
+BEGIN:VEVENT
+UID:7f361b0f7ab8ab70@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270109T083000
+DTEND;TZID=Europe/Minsk:20270109T140000
+SUMMARY:[Экзамен] СММиФ
+LOCATION:320-4 к.
+DESCRIPTION:Специальные математические методы и функции
+END:VEVENT
+BEGIN:VEVENT
+UID:f97e6fdb4ca690cc@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270113T140000
+DTEND;TZID=Europe/Minsk:20270113T150000
+SUMMARY:[Консультация] СПЭ
+LOCATION:108-3 к.
+DESCRIPTION:Современная политэкономия
+END:VEVENT
+BEGIN:VEVENT
+UID:0bfc5ccda8e1e1e5@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270114T083000
+DTEND;TZID=Europe/Minsk:20270114T140000
+SUMMARY:[Экзамен] СПЭ
+LOCATION:110-3 к.
+DESCRIPTION:Современная политэкономия
+END:VEVENT
+BEGIN:VEVENT
+UID:9907bdfab6f41818@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270116T140000
+DTEND;TZID=Europe/Minsk:20270116T150000
+SUMMARY:[Консультация] ТВиМС
+LOCATION:414-5 к.
+DESCRIPTION:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:dc60b0061a06415c@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270118T083000
+DTEND;TZID=Europe/Minsk:20270118T140000
+SUMMARY:[Экзамен] ТВиМС
+LOCATION:414-5 к.
+DESCRIPTION:Теория вероятностей и математическая статистика
+END:VEVENT
+BEGIN:VEVENT
+UID:91ec8dbd8bf520c8@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270122T150000
+DTEND;TZID=Europe/Minsk:20270122T160000
+SUMMARY:[Консультация] Философия
+LOCATION:301-4 к.
+DESCRIPTION:Философия
+END:VEVENT
+BEGIN:VEVENT
+UID:983ec4ba0bddc865@bsuir-assistant.local
+DTSTART;TZID=Europe/Minsk:20270123T150000
+DTEND;TZID=Europe/Minsk:20270123T210000
+SUMMARY:[Экзамен] Философия
+LOCATION:301-4 к.
+DESCRIPTION:Философия
+END:VEVENT
+END:VCALENDAR

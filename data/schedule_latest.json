@@ -1,0 +1,2169 @@
+{
+  "startDate": "01.09.2026",
+  "endDate": "28.12.2026",
+  "startExamsDate": "29.12.2026",
+  "endExamsDate": "25.01.2027",
+  "employeeDto": null,
+  "studentGroupDto": {
+    "name": "513801",
+    "facultyId": 20017,
+    "facultyAbbrev": "ФКП",
+    "facultyName": "Факультет компьютерного проектирования",
+    "specialityDepartmentEducationFormId": 20862,
+    "specialityName": "Компьютерная инженерия",
+    "specialityAbbrev": "КИ (ПМС)",
+    "course": 2,
+    "id": 24882,
+    "calendarId": "8a7695c53b366f4e6bb4c01ae02821efacd1a75d14b1152d28b29d34fb1e4882@group.calendar.google.com",
+    "educationDegree": 1
+  },
+  "schedules": {
+    "Четверг": [
+      {
+        "auditories": [
+          "604-2 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ЛР",
+        "note": "занятия по 17.12",
+        "numSubgroup": 0,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БД",
+        "subjectFullName": "Базы данных",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 532099,
+            "firstName": "Анастасия",
+            "middleName": "Владимировна",
+            "lastName": "Воробей",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.vorobey@bsuir.by",
+            "urlId": "a-vorobej",
+            "calendarId": "ssshsn4c1slq0mqbpp11mnmvl4@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "10.09.2026",
+        "endLessonDate": "17.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "317-1 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 1,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ЭП",
+        "subjectFullName": "Электронные приборы",
+        "weekNumber": [
+          1
+        ],
+        "employees": [
+          {
+            "id": 505991,
+            "firstName": "Дмитрий",
+            "middleName": "Александрович",
+            "lastName": "Короткевич",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "d.korotkevich@bsuir.by",
+            "urlId": "d-korotkevich",
+            "calendarId": "ubjn7adeodq85crt0q73eh64q8@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "03.09.2026",
+        "endLessonDate": "24.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "603-2 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БЖЧ",
+        "subjectFullName": "Безопасность жизнедеятельности человека",
+        "weekNumber": [
+          2
+        ],
+        "employees": [
+          {
+            "id": 501371,
+            "firstName": "Наталья",
+            "middleName": "Анатольевна",
+            "lastName": "Капустина",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "kapustina@bsuir.by",
+            "urlId": "n-kapustina",
+            "calendarId": "f0295e6c40f1809f188ade8030fe4d46ac621688dbd0791cebcf8d8a35a1dd89@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "10.09.2026",
+        "endLessonDate": "03.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "317-1 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 2,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ЭП",
+        "subjectFullName": "Электронные приборы",
+        "weekNumber": [
+          3
+        ],
+        "employees": [
+          {
+            "id": 505991,
+            "firstName": "Дмитрий",
+            "middleName": "Александрович",
+            "lastName": "Короткевич",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "d.korotkevich@bsuir.by",
+            "urlId": "d-korotkevich",
+            "calendarId": "ubjn7adeodq85crt0q73eh64q8@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "17.09.2026",
+        "endLessonDate": "10.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "317-1 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ЭП",
+        "subjectFullName": "Электронные приборы",
+        "weekNumber": [
+          4
+        ],
+        "employees": [
+          {
+            "id": 505991,
+            "firstName": "Дмитрий",
+            "middleName": "Александрович",
+            "lastName": "Короткевич",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "d.korotkevich@bsuir.by",
+            "urlId": "d-korotkevich",
+            "calendarId": "ubjn7adeodq85crt0q73eh64q8@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "24.09.2026",
+        "endLessonDate": "17.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ФизК",
+        "subjectFullName": "Физическая культура",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [],
+        "dateLesson": null,
+        "startLessonDate": "03.09.2026",
+        "endLessonDate": "24.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "206-3 к."
+        ],
+        "endLessonTime": "15:00",
+        "lessonTypeAbbrev": "ЛК",
+        "note": "занятия по 03.12",
+        "numSubgroup": 0,
+        "startLessonTime": "13:35",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БД",
+        "subjectFullName": "Базы данных",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 520632,
+            "firstName": "Инна",
+            "middleName": "Владимировна",
+            "lastName": "Андриалович",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "andryinna@bsuir.by",
+            "urlId": "i-andrialovich",
+            "calendarId": "c95fum04qq8hju3a6ce8uiq31o@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "03.09.2026",
+        "endLessonDate": "24.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "301-4 к."
+        ],
+        "endLessonTime": "16:55",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": "с 14.09",
+        "numSubgroup": 0,
+        "startLessonTime": "15:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "Философия",
+        "subjectFullName": "Философия",
+        "weekNumber": [
+          3
+        ],
+        "employees": [
+          {
+            "id": 500630,
+            "firstName": "Виталий",
+            "middleName": "Васильевич",
+            "lastName": "Шепетюк",
+            "degree": "кандидат философских наук",
+            "degreeAbbrev": "к.ф.н.",
+            "rank": "доцент",
+            "email": null,
+            "urlId": "v-shepetiuk",
+            "calendarId": "hhelqe13md62pf261qseco6hkg@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "17.09.2026",
+        "endLessonDate": "10.12.2026",
+        "split": false,
+        "announcement": false
+      }
+    ],
+    "Пятница": [
+      {
+        "auditories": [
+          "502-2 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ЛР",
+        "note": "занятия по 27.11",
+        "numSubgroup": 1,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БД",
+        "subjectFullName": "Базы данных",
+        "weekNumber": [
+          1
+        ],
+        "employees": [
+          {
+            "id": 532099,
+            "firstName": "Анастасия",
+            "middleName": "Владимировна",
+            "lastName": "Воробей",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.vorobey@bsuir.by",
+            "urlId": "a-vorobej",
+            "calendarId": "ssshsn4c1slq0mqbpp11mnmvl4@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "04.09.2026",
+        "endLessonDate": "25.12.2026",
+        "split": true,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "311а-1 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ЭП",
+        "subjectFullName": "Электронные приборы",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 504367,
+            "firstName": "Вадим",
+            "middleName": "Евгеньевич",
+            "lastName": "Адамович",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "adamovich@bsuir.by",
+            "urlId": "v-adamovich",
+            "calendarId": "l73fp5iu3nbej5n0v2ul1pak9c@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "11.09.2026",
+        "endLessonDate": "18.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "502-2 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ЛР",
+        "note": "занятия по 11.12",
+        "numSubgroup": 2,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БД",
+        "subjectFullName": "Базы данных",
+        "weekNumber": [
+          3
+        ],
+        "employees": [
+          {
+            "id": 532099,
+            "firstName": "Анастасия",
+            "middleName": "Владимировна",
+            "lastName": "Воробей",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.vorobey@bsuir.by",
+            "urlId": "a-vorobej",
+            "calendarId": "ssshsn4c1slq0mqbpp11mnmvl4@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "18.09.2026",
+        "endLessonDate": "11.12.2026",
+        "split": true,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "603-2 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 2,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БЖЧ",
+        "subjectFullName": "Безопасность жизнедеятельности человека",
+        "weekNumber": [
+          1
+        ],
+        "employees": [
+          {
+            "id": 501371,
+            "firstName": "Наталья",
+            "middleName": "Анатольевна",
+            "lastName": "Капустина",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "kapustina@bsuir.by",
+            "urlId": "n-kapustina",
+            "calendarId": "f0295e6c40f1809f188ade8030fe4d46ac621688dbd0791cebcf8d8a35a1dd89@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "04.09.2026",
+        "endLessonDate": "25.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "502-2 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": "занятия по 27.11",
+        "numSubgroup": 1,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БД",
+        "subjectFullName": "Базы данных",
+        "weekNumber": [
+          1
+        ],
+        "employees": [
+          {
+            "id": 532099,
+            "firstName": "Анастасия",
+            "middleName": "Владимировна",
+            "lastName": "Воробей",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.vorobey@bsuir.by",
+            "urlId": "a-vorobej",
+            "calendarId": "ssshsn4c1slq0mqbpp11mnmvl4@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "04.09.2026",
+        "endLessonDate": "25.12.2026",
+        "split": true,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "603-2 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БЖЧ",
+        "subjectFullName": "Безопасность жизнедеятельности человека",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 501371,
+            "firstName": "Наталья",
+            "middleName": "Анатольевна",
+            "lastName": "Капустина",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "kapustina@bsuir.by",
+            "urlId": "n-kapustina",
+            "calendarId": "f0295e6c40f1809f188ade8030fe4d46ac621688dbd0791cebcf8d8a35a1dd89@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "11.09.2026",
+        "endLessonDate": "18.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "603-2 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 1,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БЖЧ",
+        "subjectFullName": "Безопасность жизнедеятельности человека",
+        "weekNumber": [
+          3
+        ],
+        "employees": [
+          {
+            "id": 501371,
+            "firstName": "Наталья",
+            "middleName": "Анатольевна",
+            "lastName": "Капустина",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "kapustina@bsuir.by",
+            "urlId": "n-kapustina",
+            "calendarId": "f0295e6c40f1809f188ade8030fe4d46ac621688dbd0791cebcf8d8a35a1dd89@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "18.09.2026",
+        "endLessonDate": "11.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "502-2 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛР",
+        "note": "занятия по 11.12",
+        "numSubgroup": 2,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БД",
+        "subjectFullName": "Базы данных",
+        "weekNumber": [
+          3
+        ],
+        "employees": [
+          {
+            "id": 532099,
+            "firstName": "Анастасия",
+            "middleName": "Владимировна",
+            "lastName": "Воробей",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.vorobey@bsuir.by",
+            "urlId": "a-vorobej",
+            "calendarId": "ssshsn4c1slq0mqbpp11mnmvl4@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "18.09.2026",
+        "endLessonDate": "11.12.2026",
+        "split": true,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "431-1 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "СПЭ",
+        "subjectFullName": "Современная политэкономия",
+        "weekNumber": [
+          1
+        ],
+        "employees": [
+          {
+            "id": 505737,
+            "firstName": "Елена",
+            "middleName": "Николаевна",
+            "lastName": "Макеева",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "e.makeeva@bsuir.by",
+            "urlId": "e-makeeva",
+            "calendarId": "gu40hu7p8afcp8gc0583nqgsck@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "04.09.2026",
+        "endLessonDate": "25.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "209-3 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ТВиМС",
+        "subjectFullName": "Теория вероятностей и математическая статистика",
+        "weekNumber": [
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500310,
+            "firstName": "Владимир",
+            "middleName": "Владимирович",
+            "lastName": "Матвеенко",
+            "degree": "кандидат физико-математических наук",
+            "degreeAbbrev": "к.ф.-м.н.",
+            "rank": "доцент",
+            "email": "vladzimir66@bsuir.by",
+            "urlId": "v-matveenko",
+            "calendarId": "r2o61mbuqiu36cvngp9oatlhlg@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "11.09.2026",
+        "endLessonDate": "18.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "209-3 к."
+        ],
+        "endLessonTime": "15:00",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "13:35",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "СММиФ",
+        "subjectFullName": "Специальные математические методы и функции",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500664,
+            "firstName": "Татьяна",
+            "middleName": "Анатольевна",
+            "lastName": "Романчук",
+            "degree": "кандидат физико-математических наук",
+            "degreeAbbrev": "к.ф.-м.н.",
+            "rank": "доцент",
+            "email": "romanchuk@bsuir.by",
+            "urlId": "t-romanchuk",
+            "calendarId": "rtnq681m4s53cs9lhqapegauuo@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "04.09.2026",
+        "endLessonDate": "25.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "509-2 к."
+        ],
+        "endLessonTime": "16:55",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "15:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "Инф. час",
+        "subjectFullName": "Информационный час",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 555986,
+            "firstName": "Александра",
+            "middleName": "Юрьевна",
+            "lastName": "Ефремова",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.efremova@bsuir.by",
+            "urlId": "a-efremova",
+            "calendarId": "6206d62003df5794e7834d6940a8f32031f336099e0e70b83ff9b379e97ecbc0@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "11.09.2026",
+        "endLessonDate": "18.12.2026",
+        "split": false,
+        "announcement": false
+      }
+    ],
+    "Понедельник": [
+      {
+        "auditories": [
+          "215-3 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ЭП",
+        "subjectFullName": "Электронные приборы",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 504504,
+            "firstName": "Павел",
+            "middleName": "Олегович",
+            "lastName": "Глецевич",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "gletsevich@bsuir.by",
+            "urlId": "p-gletsevich",
+            "calendarId": "154krn0et7sf26jbvg72fljel4@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "07.09.2026",
+        "endLessonDate": "28.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "310-4 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ПнаЯВУ",
+        "subjectFullName": "Программирование на языках высокого уровня",
+        "weekNumber": [
+          1,
+          3
+        ],
+        "employees": [
+          {
+            "id": 500528,
+            "firstName": "Виталий",
+            "middleName": "Геннадьевич",
+            "lastName": "Русин",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "v.rusin@bsuir.by",
+            "urlId": "v-rusin",
+            "calendarId": "0ip7j0v3qngrgifmg44u31a29s@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "14.09.2026",
+        "endLessonDate": "21.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [],
+        "endLessonTime": "15:00",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "13:35",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ФизК",
+        "subjectFullName": "Физическая культура",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [],
+        "dateLesson": null,
+        "startLessonDate": "07.09.2026",
+        "endLessonDate": "28.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "312-4 к."
+        ],
+        "endLessonTime": "16:55",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "15:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "СПЭ",
+        "subjectFullName": "Современная политэкономия",
+        "weekNumber": [
+          1,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 556529,
+            "firstName": "Тимур",
+            "middleName": "Нугзарович",
+            "lastName": "Гахария",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "t.gakhariia@bsuir.by",
+            "urlId": "t-gakhariia",
+            "calendarId": "d2fd415fc27aa507fcc87f29c79ece9c0166ec0321eaf20d543afabae7b8cd84@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "14.09.2026",
+        "endLessonDate": "21.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "316-4 к."
+        ],
+        "endLessonTime": "18:30",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "17:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ТВиМС",
+        "subjectFullName": "Теория вероятностей и математическая статистика",
+        "weekNumber": [
+          1,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500310,
+            "firstName": "Владимир",
+            "middleName": "Владимирович",
+            "lastName": "Матвеенко",
+            "degree": "кандидат физико-математических наук",
+            "degreeAbbrev": "к.ф.-м.н.",
+            "rank": "доцент",
+            "email": "vladzimir66@bsuir.by",
+            "urlId": "v-matveenko",
+            "calendarId": "r2o61mbuqiu36cvngp9oatlhlg@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "14.09.2026",
+        "endLessonDate": "21.12.2026",
+        "split": false,
+        "announcement": false
+      }
+    ],
+    "Вторник": [
+      {
+        "auditories": [
+          "409-1 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ВОВСНВМВ",
+        "subjectFullName": "Великая Отечественная война советского народа (в контексте Второй мировой войны)",
+        "weekNumber": [
+          1,
+          3
+        ],
+        "employees": [
+          {
+            "id": 500362,
+            "firstName": "Наталия",
+            "middleName": "Ивановна",
+            "lastName": "Куракевич",
+            "degree": "кандидат исторических наук",
+            "degreeAbbrev": "к.и.н.",
+            "rank": "доцент",
+            "email": "kurakevich@bsuir.by",
+            "urlId": "n-kurakevich",
+            "calendarId": "rojkmjbgrcnhfnt92u8a51pgcs@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "01.09.2026",
+        "endLessonDate": "22.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "409-1 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "СПЭ",
+        "subjectFullName": "Современная политэкономия",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 505737,
+            "firstName": "Елена",
+            "middleName": "Николаевна",
+            "lastName": "Макеева",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "e.makeeva@bsuir.by",
+            "urlId": "e-makeeva",
+            "calendarId": "gu40hu7p8afcp8gc0583nqgsck@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "08.09.2026",
+        "endLessonDate": "15.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "409-1 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "Философия",
+        "subjectFullName": "Философия",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500630,
+            "firstName": "Виталий",
+            "middleName": "Васильевич",
+            "lastName": "Шепетюк",
+            "degree": "кандидат философских наук",
+            "degreeAbbrev": "к.ф.н.",
+            "rank": "доцент",
+            "email": null,
+            "urlId": "v-shepetiuk",
+            "calendarId": "hhelqe13md62pf261qseco6hkg@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "01.09.2026",
+        "endLessonDate": "22.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "311-4 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "СММиФ",
+        "subjectFullName": "Специальные математические методы и функции",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500664,
+            "firstName": "Татьяна",
+            "middleName": "Анатольевна",
+            "lastName": "Романчук",
+            "degree": "кандидат физико-математических наук",
+            "degreeAbbrev": "к.ф.-м.н.",
+            "rank": "доцент",
+            "email": "romanchuk@bsuir.by",
+            "urlId": "t-romanchuk",
+            "calendarId": "rtnq681m4s53cs9lhqapegauuo@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "01.09.2026",
+        "endLessonDate": "22.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "410-4 к."
+        ],
+        "endLessonTime": "15:00",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": "Перенос с 29.09 на 05.10 15:30, 401-2",
+        "numSubgroup": 0,
+        "startLessonTime": "13:35",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ВОВСНВМВ",
+        "subjectFullName": "Великая Отечественная война советского народа (в контексте Второй мировой войны)",
+        "weekNumber": [
+          1,
+          3
+        ],
+        "employees": [
+          {
+            "id": 500373,
+            "firstName": "Юрий",
+            "middleName": "Юрьевич",
+            "lastName": "Янковский",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "yankouski@bsuir.by",
+            "urlId": "iu-iankovskij",
+            "calendarId": "fgdt35e1r74oe5tc8a8lg6qqg8@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "01.09.2026",
+        "endLessonDate": "22.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "502-5 к."
+        ],
+        "endLessonTime": "15:00",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 1,
+        "startLessonTime": "13:35",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ПнаЯВУ",
+        "subjectFullName": "Программирование на языках высокого уровня",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 536215,
+            "firstName": "Артём",
+            "middleName": "Владимирович",
+            "lastName": "Марзалюк",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.marzaliuk@bsuir.by",
+            "urlId": "a-marzaliuk",
+            "calendarId": "v6o8em2s418fgn91vqkgm7gr8c@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "08.09.2026",
+        "endLessonDate": "15.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "414-4 к."
+        ],
+        "endLessonTime": "16:55",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "15:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "К.Ч.",
+        "subjectFullName": "Кураторский, информационный час",
+        "weekNumber": [
+          1,
+          3
+        ],
+        "employees": [
+          {
+            "id": 555986,
+            "firstName": "Александра",
+            "middleName": "Юрьевна",
+            "lastName": "Ефремова",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.efremova@bsuir.by",
+            "urlId": "a-efremova",
+            "calendarId": "6206d62003df5794e7834d6940a8f32031f336099e0e70b83ff9b379e97ecbc0@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "01.09.2026",
+        "endLessonDate": "22.12.2026",
+        "split": false,
+        "announcement": false
+      }
+    ],
+    "Среда": [
+      {
+        "auditories": [
+          "211-3 к."
+        ],
+        "endLessonTime": "09:55",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "08:30",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ПнаЯВУ",
+        "subjectFullName": "Программирование на языках высокого уровня",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500528,
+            "firstName": "Виталий",
+            "middleName": "Геннадьевич",
+            "lastName": "Русин",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "v.rusin@bsuir.by",
+            "urlId": "v-rusin",
+            "calendarId": "0ip7j0v3qngrgifmg44u31a29s@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "02.09.2026",
+        "endLessonDate": "23.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "211-3 к."
+        ],
+        "endLessonTime": "11:30",
+        "lessonTypeAbbrev": "ЛК",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "10:05",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "БЖЧ",
+        "subjectFullName": "Безопасность жизнедеятельности человека",
+        "weekNumber": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500197,
+            "firstName": "Вероника",
+            "middleName": "Ивановна",
+            "lastName": "Камлач",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "kamlachvi@bsuir.by",
+            "urlId": "v-kamlach",
+            "calendarId": "2j6uvqpd88t6cv71qiusmpi5k0@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "02.09.2026",
+        "endLessonDate": "23.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "512-5 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ПнаЯВУ",
+        "subjectFullName": "Программирование на языках высокого уровня",
+        "weekNumber": [
+          1,
+          3
+        ],
+        "employees": [
+          {
+            "id": 536215,
+            "firstName": "Артём",
+            "middleName": "Владимирович",
+            "lastName": "Марзалюк",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.marzaliuk@bsuir.by",
+            "urlId": "a-marzaliuk",
+            "calendarId": "v6o8em2s418fgn91vqkgm7gr8c@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "02.09.2026",
+        "endLessonDate": "23.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "419-4 к."
+        ],
+        "endLessonTime": "13:25",
+        "lessonTypeAbbrev": "ПЗ",
+        "note": "с 14.09",
+        "numSubgroup": 0,
+        "startLessonTime": "12:00",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "Философия",
+        "subjectFullName": "Философия",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 500630,
+            "firstName": "Виталий",
+            "middleName": "Васильевич",
+            "lastName": "Шепетюк",
+            "degree": "кандидат философских наук",
+            "degreeAbbrev": "к.ф.н.",
+            "rank": "доцент",
+            "email": null,
+            "urlId": "v-shepetiuk",
+            "calendarId": "hhelqe13md62pf261qseco6hkg@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "09.09.2026",
+        "endLessonDate": "16.12.2026",
+        "split": false,
+        "announcement": false
+      },
+      {
+        "auditories": [
+          "512-5 к."
+        ],
+        "endLessonTime": "15:00",
+        "lessonTypeAbbrev": "ЛР",
+        "note": null,
+        "numSubgroup": 2,
+        "startLessonTime": "13:35",
+        "studentGroups": [
+          {
+            "specialityName": "Компьютерная инженерия",
+            "specialityCode": "6-05-0611-05",
+            "numberOfStudents": 27,
+            "name": "513801",
+            "educationDegree": 1
+          }
+        ],
+        "subject": "ПнаЯВУ",
+        "subjectFullName": "Программирование на языках высокого уровня",
+        "weekNumber": [
+          2,
+          4
+        ],
+        "employees": [
+          {
+            "id": 536215,
+            "firstName": "Артём",
+            "middleName": "Владимирович",
+            "lastName": "Марзалюк",
+            "degree": "",
+            "degreeAbbrev": "",
+            "rank": null,
+            "email": "a.marzaliuk@bsuir.by",
+            "urlId": "a-marzaliuk",
+            "calendarId": "v6o8em2s418fgn91vqkgm7gr8c@group.calendar.google.com",
+            "jobPositions": null,
+            "chief": false
+          }
+        ],
+        "dateLesson": null,
+        "startLessonDate": "09.09.2026",
+        "endLessonDate": "16.12.2026",
+        "split": false,
+        "announcement": false
+      }
+    ]
+  },
+  "nextSchedules": {},
+  "currentTerm": "Осенний",
+  "nextTerm": "Весенний",
+  "exams": [
+    {
+      "auditories": [
+        "601-2 к."
+      ],
+      "endLessonTime": "15:00",
+      "lessonTypeAbbrev": "Консультация",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "14:00",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "БЖЧ",
+      "subjectFullName": "Безопасность жизнедеятельности человека",
+      "weekNumber": [
+        3
+      ],
+      "employees": [
+        {
+          "id": 500197,
+          "firstName": "Вероника",
+          "middleName": "Ивановна",
+          "lastName": "Камлач",
+          "degree": "",
+          "degreeAbbrev": "",
+          "rank": null,
+          "email": "kamlachvi@bsuir.by",
+          "urlId": "v-kamlach",
+          "calendarId": "2j6uvqpd88t6cv71qiusmpi5k0@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "04.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "601-2 к."
+      ],
+      "endLessonTime": "14:00",
+      "lessonTypeAbbrev": "Экзамен",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "08:30",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "БЖЧ",
+      "subjectFullName": "Безопасность жизнедеятельности человека",
+      "weekNumber": [
+        3
+      ],
+      "employees": [
+        {
+          "id": 500197,
+          "firstName": "Вероника",
+          "middleName": "Ивановна",
+          "lastName": "Камлач",
+          "degree": "",
+          "degreeAbbrev": "",
+          "rank": null,
+          "email": "kamlachvi@bsuir.by",
+          "urlId": "v-kamlach",
+          "calendarId": "2j6uvqpd88t6cv71qiusmpi5k0@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "05.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "320-4 к."
+      ],
+      "endLessonTime": "15:00",
+      "lessonTypeAbbrev": "Консультация",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "14:00",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "СММиФ",
+      "subjectFullName": "Специальные математические методы и функции",
+      "weekNumber": [
+        3
+      ],
+      "employees": [
+        {
+          "id": 500664,
+          "firstName": "Татьяна",
+          "middleName": "Анатольевна",
+          "lastName": "Романчук",
+          "degree": "кандидат физико-математических наук",
+          "degreeAbbrev": "к.ф.-м.н.",
+          "rank": "доцент",
+          "email": "romanchuk@bsuir.by",
+          "urlId": "t-romanchuk",
+          "calendarId": "rtnq681m4s53cs9lhqapegauuo@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "08.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "320-4 к."
+      ],
+      "endLessonTime": "14:00",
+      "lessonTypeAbbrev": "Экзамен",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "08:30",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "СММиФ",
+      "subjectFullName": "Специальные математические методы и функции",
+      "weekNumber": [
+        3
+      ],
+      "employees": [
+        {
+          "id": 500664,
+          "firstName": "Татьяна",
+          "middleName": "Анатольевна",
+          "lastName": "Романчук",
+          "degree": "кандидат физико-математических наук",
+          "degreeAbbrev": "к.ф.-м.н.",
+          "rank": "доцент",
+          "email": "romanchuk@bsuir.by",
+          "urlId": "t-romanchuk",
+          "calendarId": "rtnq681m4s53cs9lhqapegauuo@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "09.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "108-3 к."
+      ],
+      "endLessonTime": "15:00",
+      "lessonTypeAbbrev": "Консультация",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "14:00",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "СПЭ",
+      "subjectFullName": "Современная политэкономия",
+      "weekNumber": [
+        4
+      ],
+      "employees": [
+        {
+          "id": 505737,
+          "firstName": "Елена",
+          "middleName": "Николаевна",
+          "lastName": "Макеева",
+          "degree": "",
+          "degreeAbbrev": "",
+          "rank": null,
+          "email": "e.makeeva@bsuir.by",
+          "urlId": "e-makeeva",
+          "calendarId": "gu40hu7p8afcp8gc0583nqgsck@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "13.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "110-3 к."
+      ],
+      "endLessonTime": "14:00",
+      "lessonTypeAbbrev": "Экзамен",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "08:30",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "СПЭ",
+      "subjectFullName": "Современная политэкономия",
+      "weekNumber": [
+        4
+      ],
+      "employees": [
+        {
+          "id": 505737,
+          "firstName": "Елена",
+          "middleName": "Николаевна",
+          "lastName": "Макеева",
+          "degree": "",
+          "degreeAbbrev": "",
+          "rank": null,
+          "email": "e.makeeva@bsuir.by",
+          "urlId": "e-makeeva",
+          "calendarId": "gu40hu7p8afcp8gc0583nqgsck@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "14.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "414-5 к."
+      ],
+      "endLessonTime": "15:00",
+      "lessonTypeAbbrev": "Консультация",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "14:00",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "ТВиМС",
+      "subjectFullName": "Теория вероятностей и математическая статистика",
+      "weekNumber": [
+        4
+      ],
+      "employees": [
+        {
+          "id": 500310,
+          "firstName": "Владимир",
+          "middleName": "Владимирович",
+          "lastName": "Матвеенко",
+          "degree": "кандидат физико-математических наук",
+          "degreeAbbrev": "к.ф.-м.н.",
+          "rank": "доцент",
+          "email": "vladzimir66@bsuir.by",
+          "urlId": "v-matveenko",
+          "calendarId": "r2o61mbuqiu36cvngp9oatlhlg@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "16.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "414-5 к."
+      ],
+      "endLessonTime": "14:00",
+      "lessonTypeAbbrev": "Экзамен",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "08:30",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "ТВиМС",
+      "subjectFullName": "Теория вероятностей и математическая статистика",
+      "weekNumber": [
+        1
+      ],
+      "employees": [
+        {
+          "id": 500310,
+          "firstName": "Владимир",
+          "middleName": "Владимирович",
+          "lastName": "Матвеенко",
+          "degree": "кандидат физико-математических наук",
+          "degreeAbbrev": "к.ф.-м.н.",
+          "rank": "доцент",
+          "email": "vladzimir66@bsuir.by",
+          "urlId": "v-matveenko",
+          "calendarId": "r2o61mbuqiu36cvngp9oatlhlg@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "18.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "301-4 к."
+      ],
+      "endLessonTime": "16:00",
+      "lessonTypeAbbrev": "Консультация",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "15:00",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "Философия",
+      "subjectFullName": "Философия",
+      "weekNumber": [
+        1
+      ],
+      "employees": [
+        {
+          "id": 500630,
+          "firstName": "Виталий",
+          "middleName": "Васильевич",
+          "lastName": "Шепетюк",
+          "degree": "кандидат философских наук",
+          "degreeAbbrev": "к.ф.н.",
+          "rank": "доцент",
+          "email": null,
+          "urlId": "v-shepetiuk",
+          "calendarId": "hhelqe13md62pf261qseco6hkg@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "22.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    },
+    {
+      "auditories": [
+        "301-4 к."
+      ],
+      "endLessonTime": "21:00",
+      "lessonTypeAbbrev": "Экзамен",
+      "note": null,
+      "numSubgroup": 0,
+      "startLessonTime": "15:00",
+      "studentGroups": [
+        {
+          "specialityName": "Компьютерная инженерия",
+          "specialityCode": "6-05-0611-05",
+          "numberOfStudents": 27,
+          "name": "513801",
+          "educationDegree": 1
+        }
+      ],
+      "subject": "Философия",
+      "subjectFullName": "Философия",
+      "weekNumber": [
+        1
+      ],
+      "employees": [
+        {
+          "id": 500630,
+          "firstName": "Виталий",
+          "middleName": "Васильевич",
+          "lastName": "Шепетюк",
+          "degree": "кандидат философских наук",
+          "degreeAbbrev": "к.ф.н.",
+          "rank": "доцент",
+          "email": null,
+          "urlId": "v-shepetiuk",
+          "calendarId": "hhelqe13md62pf261qseco6hkg@group.calendar.google.com",
+          "jobPositions": null,
+          "chief": false
+        }
+      ],
+      "dateLesson": "23.01.2027",
+      "startLessonDate": null,
+      "endLessonDate": null,
+      "split": false,
+      "announcement": false
+    }
+  ],
+  "currentPeriod": "Осенний",
+  "isZaochOrDist": false,
+  "_meta": {
+    "group": "513801",
+    "current_week": 2,
+    "last_update_date": null
+  }
+}
