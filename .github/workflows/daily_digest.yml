@@ -1,0 +1,15 @@
+name: Daily Study Digest (08:00 & 20:00 Minsk)
+
+on:
+  schedule:
+    # 05:00 UTC = 08:00 Minsk, 17:00 UTC = 20:00 Minsk
+    - cron: "5 5 * * *"
+    - cron: "5 17 * * *"
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render /notify endpoint
+        run: curl -fsS --max-time 60 https://bsuir-study-assistant.onrender.com/notify

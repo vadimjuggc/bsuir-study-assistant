@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import datetime as dt
 import os
 from pathlib import Path
 
@@ -9,6 +10,17 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 REPORTS_DIR = ROOT_DIR / "reports"
 LABS_DIR = ROOT_DIR / "labs"
+MINSK_TZ = dt.timezone(dt.timedelta(hours=3))
+
+
+def minsk_now() -> dt.datetime:
+    """Return current datetime in Europe/Minsk (UTC+3)."""
+    return dt.datetime.now(MINSK_TZ)
+
+
+def minsk_today() -> dt.date:
+    """Return current date in Europe/Minsk (UTC+3)."""
+    return minsk_now().date()
 
 
 def load_env(env_path: Path | None = None) -> dict[str, str]:

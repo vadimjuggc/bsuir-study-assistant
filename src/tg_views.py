@@ -16,8 +16,23 @@ from analyzer import (
     lessons_for_date,
     week_for_date,
 )
-from config import DATA_DIR, get_subgroup
+from config import DATA_DIR, get_subgroup, minsk_today
 from iis_client import fetch_lecturer_announcements, sync_schedule
+
+
+def _ensure_fresh_schedule() -> dict[str, Any]:
+    """Ensure schedule_latest.json exists and was synced on the current Minsk date."""
+    p = DATA_DIR / "schedule_latest.json"
+    today_iso = minsk_today().isoformat()
+    if p.exists():
+        data = json.loads(p.read_text(encoding="utf-8"))
+        if (data.get("_meta") or {}).get("synced_date") == today_iso:
+            return data
+    try:
+        sync_schedule()
+    except Exception:
+        pass
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
 def _load_state() -> dict[str, Any]:
@@ -32,8 +47,7 @@ def _save_state(state: dict[str, Any]) -> None:
 
 
 def _load_schedule() -> dict[str, Any]:
-    p = DATA_DIR / "schedule_latest.json"
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    return _ensure_fresh_schedule()
 
 
 def _progress_bar(done: int, total: int, width: int = 8) -> str:
@@ -45,7 +59,7 @@ def _progress_bar(done: int, total: int, width: int = 8) -> str:
 
 def render_summary() -> str:
     """Render concise, high-signal daily summary card in Telegram HTML."""
-    today = dt.date.today()
+    today = minsk_today()
     tomorrow = today + dt.timedelta(days=1)
     state = _load_state()
     sched = _load_schedule()
@@ -103,7 +117,7 @@ def render_summary() -> str:
 
 def render_labs_and_deadlines() -> str:
     """Render progress bars and paced deadlines for all incomplete subjects."""
-    today = dt.date.today()
+    today = minsk_today()
     state = _load_state()
     deadlines = generate_lab_deadlines(state, today)
 
@@ -139,7 +153,7 @@ def render_labs_and_deadlines() -> str:
 
 def render_omissions() -> str:
     """Render monthly omission budget card excluding PE and curatorial hours."""
-    today = dt.date.today()
+    today = minsk_today()
     state = _load_state()
     om = analyze_omissions(state, today)
 
@@ -164,7 +178,7 @@ def render_omissions() -> str:
 
 def render_session_and_gpa() -> str:
     """Render exam countdown, GPA stats, and target GPA simulator."""
-    today = dt.date.today()
+    today = minsk_today()
     state = _load_state()
     gpa = compute_gpa_targets(state)
 
@@ -201,7 +215,7 @@ def render_session_and_gpa() -> str:
 
 def render_focus_plan() -> str:
     """Generate a concrete, actionable 2-hour study plan for today."""
-    today = dt.date.today()
+    today = minsk_today()
     state = _load_state()
     deadlines = generate_lab_deadlines(state, today)
 

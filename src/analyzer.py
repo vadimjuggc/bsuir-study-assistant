@@ -6,7 +6,7 @@ import datetime as dt
 import json
 from typing import Any
 
-from config import DATA_DIR, REPORTS_DIR, get_subgroup
+from config import DATA_DIR, REPORTS_DIR, get_subgroup, minsk_today
 
 WEEKDAYS_RU = [
     "Понедельник",
@@ -77,7 +77,7 @@ def lessons_for_date(
 
 def analyze_omissions(state: dict[str, Any], today: dt.date | None = None) -> dict[str, Any]:
     """Compute monthly and semester unexcused hours (excluding ignored subjects)."""
-    today = today or dt.date.today()
+    today = today or minsk_today()
     curr_ym = today.strftime("%Y-%m")
     om = state.get("omissions") or {}
     ignored = set(om.get("ignored_subjects") or [])
@@ -182,7 +182,7 @@ def build_daily_report(
     diffs: dict[str, list[str]] | None = None,
 ) -> tuple[str, str]:
     """Generate actionable Markdown daily digest and return (report_text, report_path)."""
-    today = today or dt.date.today()
+    today = today or minsk_today()
     tomorrow = today + dt.timedelta(days=1)
 
     state = json.loads((DATA_DIR / "student_state.json").read_text(encoding="utf-8"))

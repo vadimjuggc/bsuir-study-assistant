@@ -9,7 +9,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-from config import DATA_DIR, get_group
+from config import DATA_DIR, get_group, minsk_today
 
 BASE_URL = "https://iis.bsuir.by/api/v1"
 USER_AGENT = "BSUIR-Study-Assistant/1.0"
@@ -113,6 +113,7 @@ def sync_schedule(group: str | None = None) -> dict[str, Any]:
         "group": grp,
         "current_week": curr_week,
         "last_update_date": last_upd,
+        "synced_date": minsk_today().isoformat(),
     }
     latest_path.write_text(json.dumps(curr_data, ensure_ascii=False, indent=2), encoding="utf-8")
 
